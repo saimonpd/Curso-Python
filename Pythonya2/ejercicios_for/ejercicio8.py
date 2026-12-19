@@ -1,0 +1,82 @@
+# Se cuenta con la siguiente información:
+# Las edades de 5 estudiantes del turno mañana.
+# Las edades de 6 estudiantes del turno tarde.
+# Las edades de 11 estudiantes del turno noche.
+# Las edades de cada estudiante deben ingresarse por teclado.
+# a) Obtener el promedio de las edades de cada turno (tres promedios)
+# b) Imprimir dichos promedios (promedio de cada turno)
+# c) Mostrar por pantalla un mensaje que indique cual de los tres turnos tiene un promedio de edades mayor.
+
+mañana = 0
+tarde = 0
+noche = 0
+
+for f in range (5):
+    edad = int(input("Introduzca la edad: "))
+    mañana = mañana+edad
+promedio1 = mañana/5
+print(f"El promedio de edad del turno de mañana es {promedio1}")
+
+for f in range (6):
+    edad = int(input("Introduzca la edad: "))
+    tarde = tarde+edad
+promedio2 = tarde/6
+print(f"El promedio de edad del turno de tarde es {promedio2}")
+
+for f in range (11):
+    edad = int(input("Introduzca la edad: "))
+    noche = noche+edad
+promedio3 = noche/11
+print(f"El promedio de edad del turno de noche es {promedio3}")
+
+mayor = -1
+
+if promedio1>promedio2:
+    mayor = promedio1
+    turno_mayor = "mañana"
+
+else:
+    mayor = promedio2
+    turno_mayor = "tarde"
+
+if mayor < promedio3:
+    mayor = promedio3
+    turno_mayor = "noche"
+
+
+print(f"El mayor es {turno_mayor} con {mayor}")
+
+
+
+# Segun la web, esta es la solucion
+# suma1=0
+# suma2=0
+# suma3=0
+
+# for f in range(5):
+#     edad=int(input("Ingrese edad:"))
+#     suma1=suma1+edad
+# pro1=suma1/5
+# print("Promedio de edades del turno mañana:")
+# print(pro1)
+
+# for f in range(6):
+#     edad=int(input("Ingrese edad:"))
+#     suma2=suma2+edad
+# pro2=suma2/6
+# print("Promedio de edades del turno tarde:")
+# print(pro2)
+
+# for f in range(11):
+#     edad=int(input("Ingrese edad:"))
+#     suma3=suma3+edad
+# pro3=suma3/11
+# print("Promedio de edades del turno noche:")
+# print(pro3)
+# if pro1<pro2 and pro1<pro3:
+#     print("El turno mañana tiene un promedio menor de edades.")
+# else:
+#     if pro2<pro3:
+#         print("El turno tarde tiene un promedio menor de edades.")
+#     else:
+#         print("El turno noche tiene un promedio menor de edades.")
